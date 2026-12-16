@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this reference by title and version."
+title: "RW Open Detailing"
+authors:
+  - name: "Редакция RW"
+version: "0.2.0"
+url: "https://github.com/rw-spb/open-detailing"
+type: dataset

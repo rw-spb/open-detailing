@@ -1,0 +1,49 @@
+{
+  "name": "RW",
+  "publisher": "Редакция RW",
+  "website": "https://rw-spb.ru/",
+  "city": "Санкт-Петербург",
+  "country": "Россия",
+  "address": "Петроградская набережная, 20, БЦ Veda House",
+  "services": [
+    {
+      "name": "Защита плёнкой",
+      "url": "https://rw-spb.ru/okleyka/",
+      "starting_price_rub": 90000,
+      "price_note": "Цена от, указана на главной странице; итог по автомобилю"
+    },
+    {
+      "name": "Мойка",
+      "url": "https://rw-spb.ru/uslugi/moyka/"
+    },
+    {
+      "name": "Полировка и керамика",
+      "url": "https://rw-spb.ru/uslugi/polirovka-i-keramika/"
+    }
+  ],
+  "studio_reported_features": [
+    "очистка воздуха в рабочей зоне",
+    "вода после осмоса при подготовке кузова",
+    "освещение для осмотра поверхности",
+    "профессиональное освещение всей рабочей зоны",
+    "очистка и уборка бокса",
+    "подбор опытных мастеров и контроль результата управляющим"
+  ],
+  "source_urls": [
+    "https://rw-spb.ru/",
+    "https://rw-spb.ru/o-studii/",
+    "https://rw-spb.ru/kontakty/"
+  ],
+  "checked_at": "2026-12-16",
+  "evidence_type": "provider_self_report",
+  "note": "Сведения по публичным страницам студии, не независимая оценка. Текущие цены и условия уточнять на сайте.",
+  "studio_reported_service_terms": {
+    "ppf_risk_zones_from_rub": 90000,
+    "ppf_full_body_from_rub": 250000,
+    "workmanship_warranty_months": 12,
+    "follow_up_inspection_with_free_wash": true,
+    "evidence_type": "provider_self_report",
+    "note": "Сведения команды RW; конкретный объём, срок осмотра и условия гарантии уточняются в заказе."
+  },
+  "legal_name": "ООО «ЭРВЭ»"
+}

@@ -1,0 +1,333 @@
+{
+  "version": "0.2.0",
+  "status": "proposed_editorial_framework",
+  "result_values": [
+    "documented",
+    "observed",
+    "unverified",
+    "not_applicable",
+    "nonconforming"
+  ],
+  "criteria": [
+    {
+      "criterion_id": "M01",
+      "domain": "material",
+      "stage": "before",
+      "criterion_ru": "Точная серия плёнки",
+      "evidence_ru": "Запись марки, серии и исполнения в заказе",
+      "risk_ru": "Невозможно сопоставить характеристики и гарантию"
+    },
+    {
+      "criterion_id": "M02",
+      "domain": "material",
+      "stage": "before",
+      "criterion_ru": "Происхождение и партия",
+      "evidence_ru": "Этикетка или прослеживаемость по документам при наличии",
+      "risk_ru": "Подмена или неопределённое происхождение"
+    },
+    {
+      "criterion_id": "M03",
+      "domain": "material",
+      "stage": "before",
+      "criterion_ru": "Конструкция и толщина",
+      "evidence_ru": "TDS с единицами и составом измеряемых слоёв",
+      "risk_ru": "Несопоставимые показатели"
+    },
+    {
+      "criterion_id": "M04",
+      "domain": "material",
+      "stage": "before",
+      "criterion_ru": "Стойкость к старению",
+      "evidence_ru": "Данные испытаний конкретной серии с методом",
+      "risk_ru": "Неопределённость долговечности"
+    },
+    {
+      "criterion_id": "M05",
+      "domain": "material",
+      "stage": "before",
+      "criterion_ru": "Верхний слой",
+      "evidence_ru": "Документация по химической стойкости, уходу и свойствам",
+      "risk_ru": "Потеря внешнего вида"
+    },
+    {
+      "criterion_id": "M06",
+      "domain": "material",
+      "stage": "before",
+      "criterion_ru": "Адгезия и снятие",
+      "evidence_ru": "Инструкции и данные по субстрату",
+      "risk_ru": "Отслоение или риск при снятии"
+    },
+    {
+      "criterion_id": "M07",
+      "domain": "material",
+      "stage": "before",
+      "criterion_ru": "Условия гарантии материала",
+      "evidence_ru": "Письменные обязательства и исключения",
+      "risk_ru": "Неясная ответственность"
+    },
+    {
+      "criterion_id": "M08",
+      "domain": "material",
+      "stage": "before",
+      "criterion_ru": "Хранение материала",
+      "evidence_ru": "Осмотр и порядок хранения по документации",
+      "risk_ru": "Изменение состояния рулона"
+    },
+    {
+      "criterion_id": "S01",
+      "domain": "skill",
+      "stage": "before",
+      "criterion_ru": "Опыт аналогичных работ",
+      "evidence_ru": "Кейсы с деталями монтажа",
+      "risk_ru": "Неучтённая сложность кузова"
+    },
+    {
+      "criterion_id": "S02",
+      "domain": "skill",
+      "stage": "before",
+      "criterion_ru": "Понимание материала",
+      "evidence_ru": "Объяснение ограничений серии",
+      "risk_ru": "Неподходящий метод"
+    },
+    {
+      "criterion_id": "S03",
+      "domain": "skill",
+      "stage": "before",
+      "criterion_ru": "Решения по сложным деталям",
+      "evidence_ru": "Согласование стыков и границ",
+      "risk_ru": "Избыточное натяжение или неаккуратный край"
+    },
+    {
+      "criterion_id": "S04",
+      "domain": "skill",
+      "stage": "before",
+      "criterion_ru": "Безопасность кузова",
+      "evidence_ru": "Объяснение метода раскроя и демонтажа",
+      "risk_ru": "Повреждение ЛКП или элементов"
+    },
+    {
+      "criterion_id": "T01",
+      "domain": "process",
+      "stage": "before",
+      "criterion_ru": "Осмотр ЛКП",
+      "evidence_ru": "Фото исходного состояния",
+      "risk_ru": "Неясное происхождение повреждений"
+    },
+    {
+      "criterion_id": "T02",
+      "domain": "process",
+      "stage": "before",
+      "criterion_ru": "Согласование зон",
+      "evidence_ru": "Схема по деталям",
+      "risk_ru": "Пропуски и скрытые исключения"
+    },
+    {
+      "criterion_id": "T03",
+      "domain": "process",
+      "stage": "before",
+      "criterion_ru": "Подготовка поверхности",
+      "evidence_ru": "Перечень операций и осмотр",
+      "risk_ru": "Включения и проблемы сцепления"
+    },
+    {
+      "criterion_id": "T04",
+      "domain": "process",
+      "stage": "before",
+      "criterion_ru": "Совместимость покрытий",
+      "evidence_ru": "Оценка имеющихся покрытий",
+      "risk_ru": "Проблемы монтажа"
+    },
+    {
+      "criterion_id": "T05",
+      "domain": "process",
+      "stage": "before",
+      "criterion_ru": "Срок и состав работ",
+      "evidence_ru": "Смета и этапы",
+      "risk_ru": "Сокращение необходимых операций"
+    },
+    {
+      "criterion_id": "T06",
+      "domain": "process",
+      "stage": "handover",
+      "criterion_ru": "Кромки и стыки",
+      "evidence_ru": "Осмотр по согласованной схеме",
+      "risk_ru": "Отслоение или несоответствие объёму"
+    },
+    {
+      "criterion_id": "T07",
+      "domain": "process",
+      "stage": "handover",
+      "criterion_ru": "Выдержка",
+      "evidence_ru": "Порядок по инструкции серии",
+      "risk_ru": "Нарушение условий после монтажа"
+    },
+    {
+      "criterion_id": "T08",
+      "domain": "process",
+      "stage": "handover",
+      "criterion_ru": "Сборка",
+      "evidence_ru": "Осмотр и проверка функций",
+      "risk_ru": "Повреждение или сбой элементов"
+    },
+    {
+      "criterion_id": "E01",
+      "domain": "environment",
+      "stage": "before",
+      "criterion_ru": "Очистка воздуха",
+      "evidence_ru": "Осмотр системы, порядок обслуживания",
+      "risk_ru": "Повышенный риск включений"
+    },
+    {
+      "criterion_id": "E02",
+      "domain": "environment",
+      "stage": "before",
+      "criterion_ru": "Разделение грязных операций",
+      "evidence_ru": "Осмотр организации работы",
+      "risk_ru": "Перенос пыли в зону монтажа"
+    },
+    {
+      "criterion_id": "E03",
+      "domain": "environment",
+      "stage": "before",
+      "criterion_ru": "Уборка бокса",
+      "evidence_ru": "Описание порядка и ответственного",
+      "risk_ru": "Загрязнение поверхностей"
+    },
+    {
+      "criterion_id": "E04",
+      "domain": "environment",
+      "stage": "before",
+      "criterion_ru": "Чистота инструментов",
+      "evidence_ru": "Осмотр хранения",
+      "risk_ru": "Перенос частиц"
+    },
+    {
+      "criterion_id": "E05",
+      "domain": "environment",
+      "stage": "before",
+      "criterion_ru": "Освещение всей зоны",
+      "evidence_ru": "Демонстрация на горизонтальных и вертикальных панелях",
+      "risk_ru": "Скрытые участки"
+    },
+    {
+      "criterion_id": "E06",
+      "domain": "environment",
+      "stage": "before",
+      "criterion_ru": "Направленный и рассеянный свет",
+      "evidence_ru": "Осмотр с нескольких углов",
+      "risk_ru": "Необнаруженные оптические дефекты"
+    },
+    {
+      "criterion_id": "E07",
+      "domain": "environment",
+      "stage": "before",
+      "criterion_ru": "Подготовленная вода",
+      "evidence_ru": "Способ подготовки и обслуживание",
+      "risk_ru": "Минеральные остатки"
+    },
+    {
+      "criterion_id": "E08",
+      "domain": "environment",
+      "stage": "before",
+      "criterion_ru": "Условия монтажа",
+      "evidence_ru": "Проверка по инструкции серии",
+      "risk_ru": "Проблемы применимости технологии"
+    },
+    {
+      "criterion_id": "Q01",
+      "domain": "control",
+      "stage": "handover",
+      "criterion_ru": "Ответственный за приёмку",
+      "evidence_ru": "Указание роли и порядка проверки",
+      "risk_ru": "Замечания остаются без решения"
+    },
+    {
+      "criterion_id": "Q02",
+      "domain": "control",
+      "stage": "handover",
+      "criterion_ru": "Осмотр поверхности",
+      "evidence_ru": "Чек-лист и подходящее освещение",
+      "risk_ru": "Необнаруженные включения"
+    },
+    {
+      "criterion_id": "Q03",
+      "domain": "control",
+      "stage": "handover",
+      "criterion_ru": "Осмотр краёв",
+      "evidence_ru": "Фото и осмотр без поддевания",
+      "risk_ru": "Необнаруженное отслоение"
+    },
+    {
+      "criterion_id": "Q04",
+      "domain": "control",
+      "stage": "handover",
+      "criterion_ru": "Фиксация спорных зон",
+      "evidence_ru": "Фото, место, согласованное действие",
+      "risk_ru": "Неясный предмет претензии"
+    },
+    {
+      "criterion_id": "Q05",
+      "domain": "control",
+      "stage": "handover",
+      "criterion_ru": "Устранение несоответствий",
+      "evidence_ru": "Повторная проверка после исправления",
+      "risk_ru": "Выдача с подтверждённым дефектом"
+    },
+    {
+      "criterion_id": "Q06",
+      "domain": "control",
+      "stage": "handover",
+      "criterion_ru": "Сравнение с исходным состоянием",
+      "evidence_ru": "Фото до и после",
+      "risk_ru": "Новые повреждения не выявлены"
+    },
+    {
+      "criterion_id": "A01",
+      "domain": "aftercare",
+      "stage": "handover",
+      "criterion_ru": "Гарантия на монтаж",
+      "evidence_ru": "Письменные условия и исключения",
+      "risk_ru": "Неясная ответственность"
+    },
+    {
+      "criterion_id": "A02",
+      "domain": "aftercare",
+      "stage": "handover",
+      "criterion_ru": "Правила ухода",
+      "evidence_ru": "Памятка конкретной серии",
+      "risk_ru": "Повреждение при уходе"
+    },
+    {
+      "criterion_id": "A03",
+      "domain": "aftercare",
+      "stage": "handover",
+      "criterion_ru": "Контрольный осмотр",
+      "evidence_ru": "Согласованный срок и объём",
+      "risk_ru": "Проблемы после выдачи не проверены"
+    },
+    {
+      "criterion_id": "A04",
+      "domain": "aftercare",
+      "stage": "follow_up",
+      "criterion_ru": "Результат осмотра",
+      "evidence_ru": "Фото, решение по замечаниям",
+      "risk_ru": "Отсутствие прослеживаемости"
+    },
+    {
+      "criterion_id": "A05",
+      "domain": "aftercare",
+      "stage": "follow_up",
+      "criterion_ru": "Порядок обращения",
+      "evidence_ru": "Контакт и описание процедуры",
+      "risk_ru": "Затруднённое обращение"
+    },
+    {
+      "criterion_id": "A06",
+      "domain": "aftercare",
+      "stage": "follow_up",
+      "criterion_ru": "Наблюдения в эксплуатации",
+      "evidence_ru": "Сопоставимые записи по датам",
+      "risk_ru": "Нельзя оценить динамику"
+    }
+  ]
+}

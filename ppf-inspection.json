@@ -1,0 +1,119 @@
+{
+  "version": "0.1.0",
+  "updated_at": "2026-12-16",
+  "status": "proposed_editorial_checklist",
+  "not_certified_standard": true,
+  "result_values": [
+    "pass",
+    "review",
+    "fail",
+    "not_applicable"
+  ],
+  "items": [
+    {
+      "id": "Q01",
+      "stage": "before",
+      "category": "scope",
+      "check_ru": "Сверить список деталей и границы покрытия с заказом",
+      "evidence_ru": "Схема или заказ-наряд"
+    },
+    {
+      "id": "Q02",
+      "stage": "before",
+      "category": "material",
+      "check_ru": "Записать производителя и точную серию плёнки",
+      "evidence_ru": "Документ или этикетка"
+    },
+    {
+      "id": "Q03",
+      "stage": "before",
+      "category": "paint",
+      "check_ru": "Зафиксировать сколы, перекрасы и повреждения до монтажа",
+      "evidence_ru": "Фото и акт приёмки"
+    },
+    {
+      "id": "Q04",
+      "stage": "handover",
+      "category": "coverage",
+      "check_ru": "Убедиться, что согласованные детали покрыты",
+      "evidence_ru": "Осмотр по схеме"
+    },
+    {
+      "id": "Q05",
+      "stage": "handover",
+      "category": "edges",
+      "check_ru": "Осмотреть доступные кромки на отслоение",
+      "evidence_ru": "Фото и осмотр без поддевания"
+    },
+    {
+      "id": "Q06",
+      "stage": "handover",
+      "category": "surface",
+      "check_ru": "Осмотреть поверхность при рассеянном и направленном свете",
+      "evidence_ru": "Фото спорной зоны"
+    },
+    {
+      "id": "Q07",
+      "stage": "handover",
+      "category": "inclusions",
+      "check_ru": "Отметить видимые включения и их расположение",
+      "evidence_ru": "Фото, оценка мастера"
+    },
+    {
+      "id": "Q08",
+      "stage": "handover",
+      "category": "bubbles",
+      "check_ru": "Отметить пузыри; уточнить возможную остаточную влагу",
+      "evidence_ru": "Фото, срок повторного осмотра"
+    },
+    {
+      "id": "Q09",
+      "stage": "handover",
+      "category": "wrinkles",
+      "check_ru": "Проверить видимые складки и деформации",
+      "evidence_ru": "Фото, оценка мастера"
+    },
+    {
+      "id": "Q10",
+      "stage": "handover",
+      "category": "cuts",
+      "check_ru": "Осмотреть доступные участки на новые следы повреждений",
+      "evidence_ru": "Сравнение с фото до работ"
+    },
+    {
+      "id": "Q11",
+      "stage": "handover",
+      "category": "assembly",
+      "check_ru": "Проверить согласованные демонтированные элементы",
+      "evidence_ru": "Внешний осмотр и функции"
+    },
+    {
+      "id": "Q12",
+      "stage": "handover",
+      "category": "warranty",
+      "check_ru": "Получить условия гарантии на монтаж и материал отдельно",
+      "evidence_ru": "Письменные условия"
+    },
+    {
+      "id": "Q13",
+      "stage": "handover",
+      "category": "care",
+      "check_ru": "Уточнить ограничения после установки для конкретной серии",
+      "evidence_ru": "Инструкция производителя"
+    },
+    {
+      "id": "Q14",
+      "stage": "follow_up",
+      "category": "inspection",
+      "check_ru": "Согласовать дату осмотра спорных участков",
+      "evidence_ru": "Запись или письменное согласование"
+    },
+    {
+      "id": "Q15",
+      "stage": "follow_up",
+      "category": "resolution",
+      "check_ru": "Зафиксировать итог повторного осмотра",
+      "evidence_ru": "Фото и согласованный результат"
+    }
+  ]
+}

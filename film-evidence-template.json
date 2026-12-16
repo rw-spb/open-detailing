@@ -1,0 +1,31 @@
+{
+  "status": "blank_template",
+  "manufacturer": null,
+  "series": null,
+  "finish": null,
+  "batch_reference": null,
+  "tds_url": null,
+  "tds_revision": null,
+  "polymer_type": null,
+  "base_thickness_um": null,
+  "installed_film_thickness_um": null,
+  "thickness_layers_included": null,
+  "thickness_tolerance_um": null,
+  "test_records": [],
+  "test_record_fields": [
+    "property",
+    "method",
+    "sample",
+    "conditions",
+    "duration",
+    "result",
+    "units",
+    "acceptance_criterion",
+    "report_url",
+    "evidence_origin"
+  ],
+  "installation_instructions_url": null,
+  "care_instructions_url": null,
+  "warranty_url": null,
+  "verified_at": null
+}
