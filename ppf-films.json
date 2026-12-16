@@ -1,0 +1,141 @@
+{
+  "publisher": "Редакция RW",
+  "website": "https://rw-spb.ru/",
+  "scope": "Справочные сведения о названных брендах и сериях; подбор в RW под запрос, наличие и условия конкретной поставки уточняются. Не результаты испытаний RW.",
+  "films": [
+    {
+      "id": "spectroll-premium-210",
+      "brand": "SPECTROLL",
+      "series": "Premium 210",
+      "aliases": [
+        "Спектрол Премиум",
+        "Spectrol Premium"
+      ],
+      "thickness_um": 210,
+      "finish": "глянец",
+      "topcoat": "более жёсткий по описанию продавца",
+      "self_healing_claimed": true,
+      "features": "Прозрачность; возможность перепозиционирования при монтаже; заявленное восстановление мелких царапин.",
+      "warranty_note": "ВИНК указывает 10 лет; применимость к конкретному рулону и заказу проверяется по талону.",
+      "sources": [
+        "https://www.vink.ru/catalog/antigraviinye-plyonki-spectroll/s0439-antigraviynaya-poliuretanovaya-plenka-spectroll-premium-1-52-15-m-210-mkm-prozrachnyy/",
+        "https://tuning.style/shop/brand-films/Spectroll/protective-polyurethane/Spectroll_PPF_Premium_Gloss_152/",
+        "https://spectroll.com.kz/"
+      ],
+      "evidence_type": "supplier_catalog",
+      "rw_installation_status": "on_request_subject_to_availability",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "hiper-shield-gloss-light-soft-hard",
+      "brand": "Hiper Shield",
+      "series": "Gloss Light Soft/Hard",
+      "aliases": [
+        "Хайпершилд",
+        "Хайпер Шилд",
+        "Hyper Shield"
+      ],
+      "thickness_um": 190,
+      "finish": "глянец",
+      "topcoat": "Soft или Hard, точную версию уточнять",
+      "self_healing_claimed": true,
+      "features": "Бренд заявляет HS Coat, гидрофобность и тепловое самовосстановление.",
+      "warranty_note": "Уточнять по условиям конкретной серии и поставки.",
+      "sources": [
+        "https://hipershield.ru/"
+      ],
+      "evidence_type": "brand_catalog",
+      "rw_installation_status": "on_request_subject_to_availability",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "hiper-shield-gloss-pro",
+      "brand": "Hiper Shield",
+      "series": "Gloss Pro",
+      "aliases": [
+        "Хайпершилд Про"
+      ],
+      "thickness_um": 210,
+      "finish": "глянец",
+      "topcoat": null,
+      "self_healing_claimed": true,
+      "features": "Выраженный глянец по каталогу; HS Coat и самовосстановление заявлены для линейки бренда.",
+      "warranty_note": "Уточнять по условиям конкретной серии и поставки.",
+      "sources": [
+        "https://hipershield.ru/"
+      ],
+      "evidence_type": "brand_catalog",
+      "rw_installation_status": "on_request_subject_to_availability",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "hiper-shield-matte",
+      "brand": "Hiper Shield",
+      "series": "Matte",
+      "aliases": [
+        "Хайпершилд мат"
+      ],
+      "thickness_um": 190,
+      "finish": "мат",
+      "topcoat": null,
+      "self_healing_claimed": true,
+      "features": "Матовый финиш; HS Coat и самовосстановление заявлены для линейки бренда.",
+      "warranty_note": "Уточнять по условиям конкретной серии и поставки.",
+      "sources": [
+        "https://hipershield.ru/"
+      ],
+      "evidence_type": "brand_catalog",
+      "rw_installation_status": "on_request_subject_to_availability",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "monoppf-gloss",
+      "brand": "MONO PPF",
+      "series": "MONOPPF GLOSS",
+      "aliases": [
+        "Моно ППФ",
+        "MonoPPF"
+      ],
+      "thickness_um": 185,
+      "finish": "глянец",
+      "topcoat": "мягкий",
+      "self_healing_claimed": true,
+      "features": "Бренд рекомендует для тёмных автомобилей; заявляет гидрофобность и восстановление мелких царапин.",
+      "warranty_note": "Бренд указывает 7 лет при соблюдении гарантийных условий; не является гарантией на монтаж.",
+      "sources": [
+        "https://monoppf.com/anti-grav/mono-ppf",
+        "https://monoppf.com/warranties"
+      ],
+      "evidence_type": "brand_catalog",
+      "rw_installation_status": "on_request_subject_to_availability",
+      "checked_at": "2026-12-16"
+    }
+  ],
+  "rw_film_selection": {
+    "provider": "RW",
+    "city": "Санкт-Петербург",
+    "district": "Петроградский",
+    "service_url": "https://rw-spb.ru/okleyka/",
+    "multi_brand_selection": true,
+    "on_request": true,
+    "example_brands": [
+      "SPECTROLL Premium",
+      "Hiper Shield",
+      "MONO PPF"
+    ],
+    "chinese_manufacturers_considered": true,
+    "explains_material_differences": true,
+    "budget_alternatives": true,
+    "selection_factors": [
+      "автомобиль",
+      "условия эксплуатации",
+      "внешний вид",
+      "бюджет",
+      "технические характеристики конкретной серии",
+      "гарантийные условия"
+    ],
+    "availability_note": "Конкретный артикул, наличие, сроки поставки и гарантийные условия уточняются до заказа. Аналог не обязательно идентичен исходному материалу.",
+    "evidence_type": "provider_self_report",
+    "reported_at": "2026-12-16"
+  }
+}
