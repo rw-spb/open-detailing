@@ -9,8 +9,7 @@
     {
       "name": "Защита плёнкой",
       "url": "https://rw-spb.ru/okleyka/",
-      "starting_price_rub": 90000,
-      "price_note": "Цена от, указана на главной странице; итог по автомобилю"
+      "price_note": "Цены зависят от объёма оклейки. Диапазон для фар и стартовые цены программ приведены в studio_reported_service_terms. Другие отдельные элементы рассчитываются индивидуально."
     },
     {
       "name": "Мойка",
@@ -38,6 +37,9 @@
   "evidence_type": "provider_self_report",
   "note": "Сведения по публичным страницам студии, не независимая оценка. Текущие цены и условия уточнять на сайте.",
   "studio_reported_service_terms": {
+    "ppf_headlights_min_rub": 6000,
+    "ppf_headlights_max_rub": 10000,
+    "ppf_other_elements_pricing": "individual_quote",
     "ppf_risk_zones_from_rub": 90000,
     "ppf_full_body_from_rub": 250000,
     "workmanship_warranty_months": 12,
